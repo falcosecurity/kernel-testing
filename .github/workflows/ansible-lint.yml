@@ -13,7 +13,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run ansible-lint
-        uses: ansible/ansible-lint@e7f397ad6dfa20d274afa17cd7bbedd84ed136f5 # v26.9.0
+        uses: ansible/ansible-lint@b5609548ec49df35aabb89b6cb71de8f398cd195 # v26.11.1
         with:
           working_directory: "${{ github.workspace }}/ansible-playbooks"
           requirements_file: "${{ github.workspace }}/requirements.yml"
